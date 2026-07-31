@@ -1,0 +1,44 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This is React by Sathya",
+  "keywords": [
+    "React",
+    "Sathya",
+    "React",
+    "Sathya",
+    "Priya"
+  ],
+  "homepage": "https://github.com/sathya09027/React#readme",
+  "bugs": {
+    "url": "https://github.com/sathya09027/React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sathya09027/React.git"
+  },
+  "license": "ISC",
+  "author": "Sathya Priya",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.4",
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.22",
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "dom": "^0.0.3",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^6.20.1",
+    "router": "^2.2.0"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
