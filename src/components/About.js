@@ -16,11 +16,11 @@ class About extends Component{
         console.log("parent render");
     
     return(
-        <div>
-            <h1> About </h1>
-            <h2> This is sathya react</h2>
+        <div className="text-center w-6/12 m-auto my-auto bg-[#fff8ed]">
+            <h1 className="font-bold p-3 m-2 text-[#3A1D0B]"> About </h1>
+            <h2 className="text-lg font-semibold text-[#78716C]"> This is sathya react</h2>
             
-            <UserClass name={"First"} location={"Germany"}/>
+            <h2 className="m-2 p-2 font-bold text-[#3A1D0B] mb-4 mt-4"><UserClass  name={"First"} location={"Germany"}/></h2>
           
         </div>
     );

@@ -32,26 +32,26 @@ if(onlineStatus===false)
 
 
  return listOfRestaurants.length===0?<Shimmer/>: (
-    <div className="body">
+    <div className="bg-[#fff8ed]">
       <div className="flex items-center gap-5">
         <div className="flex items-center p-4 m-4 gap-4">
-          <input type="text" className="border border-solid border-black rounded-xl" value={searchText} onChange={((e)=>{
+          <input type="text" className="border border-[#D6C3A5] border-solid rounded-lg px-2 py-1 bg-[#FFFFFF]" value={searchText} onChange={((e)=>{
             setSearchText(e.target.value);
           })}></input>
-          <button className="px-4 py-2 bg-green-100 rounded-md" onClick={()=>{
+          <button className="px-4 py-2 rounded-md bg-[#EA580C] hover:bg-[#C2410C]" onClick={()=>{
             const filteredRestaurant=listOfRestaurants.filter((res)=> 
               res.name.toLowerCase().includes(searchText.toLowerCase()));
             setFilteredRestaurant(filteredRestaurant);
           }}>search</button>
         </div>
-        <button className="ml-8 px-4 py-1 bg-gray-100 items-center rounded-lg h-50" onClick={()=>{
+        <button className="cursor-pointer ml-8 px-4 py-1 text-black items-center rounded-lg h-10 bg-[#FEF3C7]" onClick={()=>{
           const filteredList=listOfRestaurants.filter((res)=>res.avgRating>4);
           setFilteredRestaurant(filteredList);
         }}
-        >Top Rated Restaurant</button>
+        >Top Rated Restaurant ⭐</button>
         <div className="m-4 p-4 flex items-center gap-2">
-          <label>UserName:</label>
-        <input className="border border-black p-2" value={loggedInUser} onChange={(e)=>setUser(e.target.value)} ></input>
+          <label className="text-[#3A1D0B]">UserName:</label>
+        <input className="border border-[#D6C3A5] text-[#3A1D0B] px-2 py-1 rounded-lg focus:outline-none bg-white" value={loggedInUser} onChange={(e)=>setUser(e.target.value)} ></input>
       </div>
       </div>
       
@@ -59,7 +59,7 @@ if(onlineStatus===false)
 
       <div className="flex flex-wrap">
           {filteredRestaurant?.map((restaurant)=>
-          (<Link  key={restaurant.id} to={"/restaurants/"+restaurant.id}> {restaurant.promoted? (<RestaurantCardPromoted resData={restaurant}/>) : (<RestaurantCard resData={restaurant}/>)}</Link>
+          (<Link  key={restaurant.id} to={"/home/restaurants/"+restaurant.id}> {restaurant.promoted? (<RestaurantCardPromoted resData={restaurant}/>) : (<RestaurantCard resData={restaurant}/>)}</Link>
         ))}
          
          

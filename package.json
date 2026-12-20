@@ -1,5 +1,5 @@
 {
-  "name": "react",
+  "name": "foodigo",
   "version": "1.0.0",
   "description": "This is React by Sathya",
   "keywords": [
@@ -26,17 +26,19 @@
     "test": "jest"
   },
   "devDependencies": {
-    "autoprefixer": "^10.5.4",
-    "parcel": "^2.16.4",
-    "postcss": "^8.5.22",
-    "tailwindcss": "^3.4.19"
+    "parcel": "^2.16.4"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.12.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "dom": "^0.0.3",
     "react": "^19.2.7",
     "react-dom": "^19.2.4",
+    "react-icons": "^5.7.0",
+    "react-redux": "^9.3.0",
     "react-router-dom": "^6.20.1",
-    "router": "^2.2.0"
+    "router": "^2.2.0",
+    "tailwindcss": "^4.3.5"
   },
   "browserslist": [
     "last 2 versions"

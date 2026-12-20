@@ -57,7 +57,7 @@ const mockMenu = [
 
         items: [
           {
-            id: "1004",
+            id: "1003",
             name: "Homestyle Amritsari Dal and Bhindi Fry Meal ",
             price: "₹300",
             imageId:CDN_URL + "fl_lossy,f_auto,q_auto,w_300,h_300,c_fit/b54d5b48e97894aa8edd69f8f3481bf2",

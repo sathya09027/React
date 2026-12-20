@@ -8,6 +8,10 @@ import Contact from "./components/Contact";
 import Error from "./components/Error";
 import RestaurantMenu from "./components/RestaurantMenu";
 import UserContext from "./utils/UserContext";
+import { Provider } from "react-redux";
+import AppStore from "./utils/AppStore";
+import Cart from "./components/Cart";
+import WelcomePage from "./components/WelcomePage";
 
 
 //import Grocery from "./components/Grocery";
@@ -33,6 +37,7 @@ const AppLayout = () => {
   const{loggedInUser}=useContext(UserContext);
   const [user,setUser]=useState("sathya");
   return (
+    <Provider store={AppStore}>
     <UserContext.Provider value={{loggedInUser:user,setUser}}  >
     <div className="app">
       
@@ -40,36 +45,47 @@ const AppLayout = () => {
     <Outlet />
     </div>
     </UserContext.Provider>
+    </Provider>
     
     
   );
 };
-const appRouter= createBrowserRouter([
+const appRouter= createBrowserRouter([{
+  path:"/",
+  element:<WelcomePage/>,
+  errorElement:<Error/>
+},
   {
-    path:"/",
+    path:"/home",
     element:<AppLayout/>,
     children:[
     {
-      path:"/",
+      index:true,
       element:<Body/>,
     },
     {
-    path:"/About",
+    path:"About",
     element:<About />,
     },
     {
-    path:"/Contact",
+    path:"Contact",
     element:<Contact />,
     },
     {
-    path:"/Grocery",
+    path:"Grocery",
     element:<Suspense fallback={<h1>Loading....</h1>}><Grocery /></Suspense>,
     },
     {
-      path:"/restaurants/:resId",
+      path:"restaurants/:resId",
       element:<RestaurantMenu />,
 
     },
+    {
+    path:"Cart",
+    element:<Cart />,
+    },
+    
+
     ],
     errorElement:<Error />,
   },
