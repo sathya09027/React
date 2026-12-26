@@ -29,7 +29,7 @@ const RestaurantCard = (props) => {
       <h4 className="py-2 text-[#57534E]">{costForTwo}</h4>
       <h4 className="py-2 text-[#15803D]">⭐{avgRating}</h4>
       <h4 className="py-2 text-[#EA580C]">Delivery Time:{deliveryTime}</h4>
-      <h4 className="py-2 text-[#3A1D0B]">User:{loggedInUser}</h4>
+      <h4 className="py-2 text-[#3A1D0B]">User: {loggedInUser}</h4>
     </div>
   );
 };

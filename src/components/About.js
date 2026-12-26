@@ -21,6 +21,7 @@ class About extends Component{
             <h2 className="text-lg font-semibold text-[#78716C]"> This is sathya react</h2>
             
             <h2 className="m-2 p-2 font-bold text-[#3A1D0B] mb-4 mt-4"><UserClass  name={"First"} location={"Germany"}/></h2>
+            
           
         </div>
     );

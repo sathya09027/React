@@ -20,13 +20,16 @@ const RestaurantMenu=()=>{
    
 
     return(
-      <div className="text-center">
+      <div className="text-center bg-[#FFF8ED] ">
+        <div className="border border-[#E7DCCB] rounded-lg">
         <h1 className="text-2xl font-bold my-4">{restaurant.name}</h1>
         <h2 className="font-bold text-lg my-2">{restaurant.cuisines.join(",")} - {restaurant.costForTwo}</h2>
+        
         {restaurant.categories.map((category,index)=>(<RestaurantCategory key={category.id} data={category}
         showItems={index=== showIndex ? true : false}
         setShowItems={()=>setShowItems(index)} dums={dummy}
         />))}
+        </div>
       </div>
     );
   };

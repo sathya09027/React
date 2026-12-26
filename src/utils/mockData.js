@@ -97,7 +97,8 @@ const mockData=[{
   "avgRating": 4.5,
   "deliveryTime": 26,
   "promoted":true,
-},{
+},
+{
     
   "id": "757707",
   "name": "Mylari Mane Briyani",

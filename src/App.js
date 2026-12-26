@@ -12,6 +12,7 @@ import { Provider } from "react-redux";
 import AppStore from "./utils/AppStore";
 import Cart from "./components/Cart";
 import WelcomePage from "./components/WelcomePage";
+import Footer from "./components/Footer";
 
 
 //import Grocery from "./components/Grocery";
@@ -43,6 +44,7 @@ const AppLayout = () => {
       
      <Header/>
     <Outlet />
+    <Footer/>
     </div>
     </UserContext.Provider>
     </Provider>

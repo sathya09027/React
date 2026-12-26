@@ -22,7 +22,7 @@ const Header = () => {
   return (
    
     <div className="flex justify-between text-white shadow-lg  bg-[#3A1D0B] ">
-      <div className="w-40">
+      <div className="w-62">
         <img
           className="shadow-lg w-full h-auto object-contain" alt="foodiego"
           src={LOGO_URL}
@@ -30,7 +30,7 @@ const Header = () => {
       </div>
       <div className="flex items-center">
         <ul className="flex p-4 m-4">
-          <li className="px-3">online status:{onlineStatus? "✅": "🔴"}</li>
+          <li className="px-3">Online status:{onlineStatus? "✅": "🔴"}</li>
           <li className="px-3"><Link to="/">🏡 Home</Link></li>
           <li className="px-3"><Link to="/home/About">ℹ️ About</Link></li>
           <li className="px-3"><Link to="/home/Contact">📞 Contact</Link></li>
